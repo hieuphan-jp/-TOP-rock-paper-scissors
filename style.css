@@ -1,0 +1,17 @@
+.container1 {
+    display: flex; 
+    border: 2px solid black; 
+    justify-content: space-between;
+    gap: 10px; 
+}
+
+.diem, .chon {
+    flex: 0 1 auto; 
+    width: 100px; 
+    background-color: aqua; 
+    border-radius: 2px;
+}
+
+.container1 button {
+    width: 100px; 
+}
